@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+psycopg2-binary
+jellyfish
+rapidfuzz
+pyahocorasick
+anthropic
+pandas
